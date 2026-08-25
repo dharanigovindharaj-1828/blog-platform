@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+#message,
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.navbar {
+    background: #222;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar a {
+    color: white;
+}
+
+.navbar button {
+    width: auto;
+    padding: 8px 15px;
+}
+
+#welcomeUser {
+    color: #ddd;
+}
+
+.blog-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.post-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.post-card h2 {
+    margin-top: 0;
+}
+
+.post-card .author {
+    color: #777;
+    text-align: left;
+}
+
+.post-card a {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.single-post {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.single-post h1 {
+    text-align: left;
+}
+
+.post-content {
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.comments-section {
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.comments-section h2 {
+    text-align: left;
+}
+
+.comment-box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.comment-box h4 {
+    margin: 0 0 8px;
+}
+
+.comment-box p {
+    text-align: left;
+    margin: 0;
+}

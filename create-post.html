@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Post - Blog Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h2>📝 My Blog</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+
+    </header>
+
+
+    <div class="container">
+
+        <h1>✍️ Create New Post</h1>
+
+        <form id="createPostForm">
+
+            <input
+                type="text"
+                id="postTitle"
+                placeholder="Enter post title"
+                required
+            >
+
+            <textarea
+                id="postContent"
+                rows="10"
+                placeholder="Write your blog post..."
+                required
+            ></textarea>
+
+            <button type="submit">
+                Publish Post
+            </button>
+
+        </form>
+
+        <p id="postMessage"></p>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

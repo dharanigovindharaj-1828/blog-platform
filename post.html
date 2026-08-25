@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog Post</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <h2>📝 My Blog</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="create-post.html">Create Post</a>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- Blog Post -->
+    <main class="blog-container">
+
+        <div id="singlePost">
+            <p>Loading post...</p>
+        </div>
+
+
+        <!-- Comments -->
+        <section class="comments-section">
+
+            <h2>💬 Comments</h2>
+
+            <form id="commentForm">
+
+                <textarea
+                    id="commentText"
+                    rows="4"
+                    placeholder="Write your comment..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Add Comment
+                </button>
+
+            </form>
+
+            <p id="commentMessage"></p>
+
+
+            <div id="commentsContainer">
+
+                <p>
+                    Loading comments...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
